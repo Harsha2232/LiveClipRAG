@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+
+# Temporary files
+temp/
+
+# Generated transcripts
+transcripts/
+
+# Media files
+*.part
+*.mp4
+
+# Python bytecode
+*.pyc
