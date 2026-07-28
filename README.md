@@ -4,7 +4,7 @@ An AI-powered YouTube Video Question Answering System using Retrieval-Augmented 
 
 ---
 
-## 📌 Features
+##  Features
 
 - Download audio from YouTube videos
 - Automatic speech-to-text using Whisper
@@ -31,7 +31,7 @@ An AI-powered YouTube Video Question Answering System using Retrieval-Augmented 
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 LiveClipRAG/
@@ -69,7 +69,7 @@ LiveClipRAG/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 Clone the repository
 
@@ -111,7 +111,7 @@ streamlit run app.py
 
 ---
 
-## 🚀 How It Works
+##  How It Works
 
 1. Enter a YouTube video URL.
 2. Download the audio.
@@ -125,7 +125,7 @@ streamlit run app.py
 
 ---
 
-## 🖥 Screenshots
+## Screenshots
 
 ### Home Page
 
@@ -149,7 +149,7 @@ streamlit run app.py
 
 ---
 
-## 📈 Future Enhancements
+##  Future Enhancements
 
 - Timestamp-based clip retrieval
 - Multi-language support
@@ -162,9 +162,10 @@ streamlit run app.py
 
 ---
 
-## 👤 Author
+##  Authors
 
 Harsha Vardhan
+Sahitya
 
 ---
 
