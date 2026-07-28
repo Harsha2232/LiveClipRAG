@@ -165,7 +165,7 @@ streamlit run app.py
 ##  Authors
 
 Harsha Vardhan
-Sahitya
+
 
 ---
 
