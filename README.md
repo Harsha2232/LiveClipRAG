@@ -1,4 +1,4 @@
-# 🎥 LiveClipRAG
+#  LiveClipRAG
 
 An AI-powered YouTube Video Question Answering System using Retrieval-Augmented Generation (RAG). The application downloads a YouTube video's audio, generates a transcript using Whisper, creates embeddings, stores them in a vector database, and answers user questions using Google's Gemini model.
 
@@ -18,7 +18,7 @@ An AI-powered YouTube Video Question Answering System using Retrieval-Augmented 
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - Python
 - Streamlit
